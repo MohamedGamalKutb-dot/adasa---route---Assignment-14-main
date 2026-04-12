@@ -1,4 +1,4 @@
-# Adasa App - Assignment 14
+# Adasa App 
 
 This document provides a comprehensive overview of the file structure, formatting, and all the technologies and core components used in this project.
 
